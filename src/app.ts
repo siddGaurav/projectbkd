@@ -7,12 +7,12 @@ const app = express();
 app.use(
   cors({
     origin: [
+      "http://localhost:3000",
       "https://qubnix.com",
+      "https://projectbkd.onrender.com",
       "https://www.qubnix.com",
-      "http://localhost:8005",
-      "https://projectown-tm2k.onrender.com"
     ],
-    methods: ["GET", "POST", "PUT", "DELETE"],
+    methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
     credentials: true,
   })
 );

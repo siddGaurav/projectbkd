@@ -10,6 +10,7 @@ export async function signUp(req: Request, res: Response) {
   try {
 
     const { name, email, message, phone } = req.body;
+    // console.log("hello work")
 
     // Validation
     if (!name || !email || !message || !phone) {
