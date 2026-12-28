@@ -29,75 +29,75 @@ export async function signUp(req: Request, res: Response) {
     });
 
     // Send Mail
-    try {
+    // try {
 
-      await transporter.sendMail({
-        from: `"Qubnix" <${process.env.ZOHOMAIL}>`,
-        to: email,
-        subject: "Thanks for contacting Qubnix",
+    //   await transporter.sendMail({
+    //     from: `"Qubnix" <${process.env.ZOHOMAIL}>`,
+    //     to: email,
+    //     subject: "Thanks for contacting Qubnix",
 
-        html: `
-        <div style="background:#050816;padding:40px 20px;font-family:Arial,sans-serif;">
-          <div style="
-            max-width:600px;
-            margin:auto;
-            background:#111827;
-            border-radius:20px;
-            padding:30px;
-            color:white;
-          ">
+    //     html: `
+    //     <div style="background:#050816;padding:40px 20px;font-family:Arial,sans-serif;">
+    //       <div style="
+    //         max-width:600px;
+    //         margin:auto;
+    //         background:#111827;
+    //         border-radius:20px;
+    //         padding:30px;
+    //         color:white;
+    //       ">
 
-            <h1 style="text-align:center;">
-              Welcome to Qubnix
-            </h1>
+    //         <h1 style="text-align:center;">
+    //           Welcome to Qubnix
+    //         </h1>
 
-            <p>
-              Hi ${name},
-            </p>
+    //         <p>
+    //           Hi ${name},
+    //         </p>
 
-            <p>
-              Your request has been received successfully.
-            </p>
+    //         <p>
+    //           Your request has been received successfully.
+    //         </p>
 
-            <div style="
-              background:#1f2937;
-              padding:20px;
-              border-radius:10px;
-              margin:20px 0;
-            ">
-              <p><b>Your Message:</b></p>
-              <p>${message}</p>
-            </div>
+    //         <div style="
+    //           background:#1f2937;
+    //           padding:20px;
+    //           border-radius:10px;
+    //           margin:20px 0;
+    //         ">
+    //           <p><b>Your Message:</b></p>
+    //           <p>${message}</p>
+    //         </div>
 
-            <p>
-              Our team will contact you within 12 hours.
-            </p>
+    //         <p>
+    //           Our team will contact you within 12 hours.
+    //         </p>
 
-            <div style="text-align:center;margin-top:30px;">
-              <a 
-                href="https://qubnix.com"
-                style="
-                  background:#7c3aed;
-                  color:white;
-                  padding:12px 24px;
-                  border-radius:50px;
-                  text-decoration:none;
-                "
-              >
-                Visit Qubnix
-              </a>
-            </div>
+    //         <div style="text-align:center;margin-top:30px;">
+    //           <a 
+    //             href="https://qubnix.com"
+    //             style="
+    //               background:#7c3aed;
+    //               color:white;
+    //               padding:12px 24px;
+    //               border-radius:50px;
+    //               text-decoration:none;
+    //             "
+    //           >
+    //             Visit Qubnix
+    //           </a>
+    //         </div>
 
-          </div>
-        </div>
-        `
-      });
+    //       </div>
+    //     </div>
+    //     `
+    //   });
 
-    } catch (mailError) {
+    // } catch (mailError) {
 
-      console.log("Mail Error:", mailError);
+    //   console.log("Mail Error:", mailError);
 
-    }
+    // }
 
     // Final Response
     return res.status(200).json({
